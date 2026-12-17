@@ -2,7 +2,7 @@ apiVersion: v1
 kind: ServiceAccount
 metadata:
   name: app1-waves-app-sa
-  namespace: app1-waves-app
+  namespace: app1-waves-ns
   annotations:
     argocd.argoproj.io/sync-wave: "-1"
 
